@@ -1,0 +1,39 @@
+{
+  "name": "paymos/oc-payments-plugin",
+  "type": "october-plugin",
+  "description": "Official Paymos non-custodial stablecoin payment plugin for October CMS (USDT, USDC, USD1, DAI, and gold-backed XAUT across 13 networks).",
+  "keywords": [
+    "october",
+    "octobercms",
+    "paymos",
+    "stablecoins",
+    "usdt",
+    "usdc",
+    "crypto",
+    "payments"
+  ],
+  "homepage": "https://paymos.io",
+  "license": "MIT",
+  "authors": [
+    {
+      "name": "Paymos Labs",
+      "email": "support@paymos.io",
+      "homepage": "https://paymos.io"
+    }
+  ],
+  "require": {
+    "php": ">=8.2",
+    "composer/installers": "~1.0 || ~2.0",
+    "paymos/php-sdk": "^1.13"
+  },
+  "autoload": {
+    "psr-4": {
+      "Paymos\\Payments\\": ""
+    }
+  },
+  "support": {
+    "issues": "https://github.com/Paymos-labs/octobercms-paymos/issues",
+    "source": "https://github.com/Paymos-labs/octobercms-paymos",
+    "docs": "https://paymos.io/docs/overview"
+  }
+}
