@@ -19,8 +19,8 @@ class Plugin extends PluginBase
     public function pluginDetails(): array
     {
         return [
-            'name' => 'Paymos Stablecoin Payments',
-            'description' => 'Accept non-custodial USDT, USDC, USD1, DAI, and gold-backed XAUT across 13 blockchain networks via Paymos.',
+            'name' => 'Paymos Crypto Payments',
+            'description' => 'Accept stablecoins (USDT, USDC, USD1, DAI) and gold-backed XAUT across 13 mainnet networks via Paymos.',
             'author' => 'Paymos Labs',
             'icon' => 'icon-credit-card',
             'homepage' => 'https://paymos.io',

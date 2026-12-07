@@ -1,8 +1,8 @@
-# Paymos Stablecoin Payments for October CMS
+# Paymos Crypto Payments for October CMS
 
-Official [Paymos](https://paymos.io) non-custodial stablecoin payment plugin for **October CMS**.
+Official [Paymos](https://paymos.io) crypto payment gateway plugin for **October CMS**.
 
-Accept **USDT, USDC, USD1, DAI, and gold-backed XAUT** across **13 blockchain networks** (TRON, Ethereum, Polygon, Arbitrum, Optimism, Base, BNB Smart Chain, Avalanche, Solana, TON, NEAR, Sui, Plasma) with 0% chargeback risk and HMAC-SHA256 verified webhooks.
+Accept 4 stablecoins (**USDT, USDC, USD1, DAI**) and **gold-backed XAUT** across **13 mainnet networks** for deposits (11 networks for withdrawals; NEAR and Sui are deposit-only) into a unified merchant balance per asset, with no forced conversion, no rolling reserves, and HMAC-SHA256 signed requests and webhooks.
 
 - Website: [paymos.io](https://paymos.io)
 - Documentation: [paymos.io/docs/overview](https://paymos.io/docs/overview)
@@ -16,7 +16,7 @@ composer require paymos/payments-plugin
 
 ## Configuration
 
-Open **Settings → Payments → Paymos Payments** in the October CMS backend and enter your Paymos Merchant API key, API secret, Project ID, and Webhook signing secret.
+Open **Settings → Payments → Paymos Payments** in the October CMS backend and enter your Paymos Merchant API key (`pk_test_...` / `pk_live_...`), API secret, Project ID (`prj_...`), and Webhook signing secret (`whsec_...`).
 
 ## Usage
 

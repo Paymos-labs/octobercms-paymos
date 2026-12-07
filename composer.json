@@ -1,7 +1,7 @@
 {
   "name": "paymos/payments-plugin",
   "type": "october-plugin",
-  "description": "Official Paymos non-custodial stablecoin payment plugin for October CMS (USDT, USDC, USD1, DAI, and gold-backed XAUT across 13 networks).",
+  "description": "Official Paymos crypto payment gateway plugin for October CMS — accept USDT, USDC, USD1, DAI, and gold-backed XAUT across 13 mainnet networks.",
   "keywords": [
     "october",
     "octobercms",
