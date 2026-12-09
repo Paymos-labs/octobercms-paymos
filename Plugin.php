@@ -43,6 +43,22 @@ class Plugin extends PluginBase
                 'class' => Models\Settings::class,
                 'order' => 500,
                 'keywords' => 'paymos stablecoin usdt usdc payments',
+                'permissions' => ['paymos.payments.manage_settings'],
+            ],
+        ];
+    }
+
+    /**
+     * Registers backend permissions for managing Paymos plugin settings.
+     *
+     * @return array<string, array<string, string>>
+     */
+    public function registerPermissions(): array
+    {
+        return [
+            'paymos.payments.manage_settings' => [
+                'tab' => 'Paymos Payments',
+                'label' => 'Manage Paymos payment gateway settings and API credentials',
             ],
         ];
     }
